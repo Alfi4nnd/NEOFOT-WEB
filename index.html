@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#83d7f5">
+  <meta name="description" content="NEOFOT — creative studio untuk video editing dan karya ekonomi kreatif.">
+  <title>NEOFOT — Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky-backdrop" aria-hidden="true">
+    <div class="pixel-cloud cloud-one"></div><div class="pixel-cloud cloud-two"></div>
+    <div class="pixel-cloud cloud-three"></div><div class="pixel-cloud cloud-four"></div>
+    <div class="pixel-cloud cloud-five"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="NEOFOT beranda">NEO<span>FOT</span><i>✦</i></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu-panel" id="menuPanel" aria-label="Pengaturan">
+      <p class="menu-heading">PENGATURAN</p>
+      <div class="setting-row"><span>Mode tampilan</span>
+        <button class="theme-switch" id="themeToggle" type="button"><span class="theme-icon">☾</span><span id="themeLabel">Dark mode</span></button>
+      </div>
+      <label class="setting-row language-row" for="languageSelect"><span>Bahasa / Language</span>
+        <select id="languageSelect">
+          <option value="id">🇮🇩 Indonesia</option><option value="en">🇬🇧 English</option>
+          <option value="ja">🇯🇵 日本語</option><option value="de">🇩🇪 Deutsch</option>
+          <option value="zh">🇨🇳 中文</option><option value="fr">🇫🇷 Français</option>
+          <option value="pt">🇵🇹 Português</option><option value="es">🇪🇸 Español</option>
+        </select>
+      </label>
+      <a href="#portfolio" data-i18n="navPortfolio">Portofolio ↗</a>
+      <a href="#videos" data-i18n="navVideos">Video Result ↗</a>
+      <a href="#about" data-i18n="navAbout">About Me ↗</a>
+      <a href="#pricelist" data-price-ui="menu">Daftar Harga ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+      <div class="hero-content">
+        <div class="logo-frame" aria-label="Tempat logo NEOFOT">
+          <img src="assets/images/NEO LOGO.png" alt="Logo NEOFOT">
+        </div>
+        <p class="eyebrow" data-i18n="eyebrow">CREATIVE ECONOMY • DIGITAL STORIES</p>
+        <h1>NEOFOT<span>Portofolio</span></h1>
+        <p class="hero-copy" data-i18n="heroCopy">Kenalan sama Neo yuk, Siapa tau kita ada kesamaan</p>
+        <div class="hero-buttons">
+          <a class="nav-button primary" href="#portfolio"><span>▦</span><b data-i18n="navPortfolio">Portofolio</b><i>↗</i></a>
+          <a class="nav-button" href="#videos"><span>▶</span><b data-i18n="navVideos">Video Result</b><i>↗</i></a>
+          <a class="nav-button" href="#about"><span>✳</span><b data-i18n="navAbout">About Me</b><i>↗</i></a>
+        </div>
+        <div class="scroll-note"><span class="scroll-line"></span><span data-i18n="scroll">SCROLL TO EXPLORE</span><span class="scroll-line"></span></div>
+        <nav class="social-links" aria-label="Media sosial">
+          <a class="social-link" href="https://www.youtube.com/@AO_Kky" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi YouTube AO Kky">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/aokyy_ch/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Instagram aokyy_ch">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"/></svg>
+          </a>
+        </nav>
+      </div>
+      <div class="hero-sticker sticker-left">✦<small>EST. CREATIVE</small></div>
+      <div class="hero-sticker sticker-right"><span>NEO</span><span>FOT</span></div>
+    </section>
+
+    <section class="section content-section" id="portfolio">
+      <div class="section-top"><div><p class="eyebrow">01 / TIMELINE ADOBE PREMIERE PRO</p><h2 data-i18n="portfolioTitle">Porto<span>folio.</span></h2></div></div>
+      <div class="portfolio-grid">
+        <article class="work-card"><div class="media-placeholder"><img src="assets/images/ss1.png" alt="Project 1"></div><div class="work-meta"><b>Project 01</b><span>01 / 05</span></div></article>
+        <article class="work-card"><div class="media-placeholder"><img src="assets/images/ss2.png" alt="Project 2"></div><div class="work-meta"><b>Project 02</b><span>02 / 05</span></div></article>
+        <article class="work-card"><div class="media-placeholder"><img src="assets/images/ss3.png" alt="Project 3"></div><div class="work-meta"><b>Project 03</b><span>03 / 05</span></div></article>
+        <article class="work-card"><div class="media-placeholder"><img src="assets/images/ss4.png" alt="Project 4"></div><div class="work-meta"><b>Project 04</b><span>04 / 05</span></div></article>
+        <article class="work-card"><div class="media-placeholder"><img src="assets/images/ss5.png" alt="Project 5"></div><div class="work-meta"><b>Project 05</b><span>05 / 05</span></div></article>
+        <article class="work-card"><div class="media-placeholder"><img src="assets/images/SS6.png" alt="Project 6"></div><div class="work-meta"><b>Project 06</b><span>06 / 05</span></div></article>
+      </div>
+      <p class="edit-tip">✦</p>
+    </section>
+
+    <section class="section content-section video-section" id="videos">
+      <div class="section-top"><div><p class="eyebrow">02 / VIDEO RESULTS</p><h2 data-i18n="videoTitle">Video <span>Result.</span></h2></div></div>
+      <div class="video-grid">
+        <article class="video-card"><div class="video-placeholder"><video controls playsinline preload="metadata"><source src="assets/videos/Keseruan Dubbing Bersama Tomodaki _ Clip.mp4" type="video/mp4"></video></div><div class="work-meta"><b>Video Project 01</b><span>01 / 03</span></div></article>
+        <article class="video-card"><div class="video-placeholder"><video controls playsinline preload="metadata"><source src="assets/videos/V1.mp4" type="video/mp4"></video></div><div class="work-meta"><b>Video Project 02</b><span>02 / 03</span></div></article>
+        <article class="video-card"><div class="video-placeholder"><video controls playsinline preload="metadata"><source src="assets/videos/V2.mp4" type="video/mp4"></video></div><div class="work-meta"><b>Video Project 03</b><span>03 / 03</span></div></article>
+      </div>
+      <p class="edit-tip">▶</p>
+    </section>
+
+    <section class="section content-section about-section" id="about">
+      <div class="about-art"><div class="pixel-sun"></div><div class="about-window"><span class="window-dots">● ● ●</span><div class="window-inner"><span class="big-pixel">N</span><span class="window-caption">CREATIVE<br>IN PROGRESS_</span></div></div><span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span></div>
+      <div class="about-copy"><p class="eyebrow">03 / THE CREATIVE BEHIND</p><h2 data-i18n="aboutTitle">Hello, we're <span>NEOFOT.</span></h2>
+        <p data-i18n="aboutText">NEOFOT adalah profil usaha di bidang ekonomi kreatif yang berfokus pada pembuatan dan penyuntingan video. Kami mengubah ide menjadi cerita visual yang menarik melalui editing yang rapi, ritme yang tepat, dan sentuhan kreatif yang punya ciri khas.</p>
+        <p data-i18n="aboutText2">Mulai dari konten digital, video promosi, hingga karya visual personal — setiap proyek adalah kesempatan untuk menyampaikan cerita dengan cara yang lebih berkesan.</p>
+        <a class="contact-link" href="https://www.instagram.com/aokyy_ch/" target="_blank" rel="noopener noreferrer"><span data-contact-label>ORDER NOW</span><span>↗</span></a>
+      </div>
+    </section>
+    <section class="section content-section price-section" id="pricelist">
+      <div class="section-top">
+        <div><p class="eyebrow" data-price-ui="eyebrow">04 / DAFTAR HARGA</p><h2 data-price-ui="title">Daftar Harga.</h2></div>
+        <p class="section-note" data-price-ui="note">Pilih layanan sesuai durasi video yang dibutuhkan.</p>
+      </div>
+      <div class="price-grid">
+        <article class="price-card"><span class="price-index">01</span><strong data-price="oneMinute">35rb / 1 menit</strong></article>
+        <article class="price-card"><span class="price-index">02</span><strong data-price="threeMinutes">50rb / 3 menit</strong></article>
+        <article class="price-card"><span class="price-index">03</span><strong data-price="fiveMinutes">75rb / 5 menit</strong></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pixel-footer">
+    <div class="footer-message"><span class="footer-star">✦</span><p>THANKS FOR VISITING<br><b>NEOFOT WORLD</b></p><span class="footer-star">✦</span></div>
+    <div class="pixel-land" aria-hidden="true">
+      <div class="grass grass-a"></div><div class="grass grass-b"></div><div class="grass grass-c"></div>
+      <div class="sheep sheep-one"><span class="sheep-body"></span><span class="sheep-head"></span><i></i><i></i></div>
+      <div class="sheep sheep-two"><span class="sheep-body"></span><span class="sheep-head"></span><i></i><i></i></div>
+      <div class="sheep sheep-three"><span class="sheep-body"></span><span class="sheep-head"></span><i></i><i></i></div>
+      <div class="pixel-flower flower-a">✿</div><div class="pixel-flower flower-b">✿</div>
+    </div>
+    <div class="copyright"><span>© <span id="year"></span> NEOFOT WEBSITE</span><span>MADE WITH LOVE</span></div>
+  </footer>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
